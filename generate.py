@@ -67,8 +67,7 @@ CONFIG = ProfileConfig(
         "early legal input matters.",
         "Complain to the police if you believe the seizure was unlawful; refer serious "
         "conduct concerns to the Independent Office for Police Conduct (IOPC).",
-        "Do not obstruct the police, destroy evidence, invent or alter records, or pay "
-        "anyone claiming they can 'fix' the seizure for a fee.",
+        "Do not obstruct the police, destroy evidence, invent or alter records.",
     ],
     details_blocks=[
         {
