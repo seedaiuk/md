@@ -44,6 +44,55 @@ CONFIG = ProfileConfig(
     },
     socials_hardcoded={},
     companies_house=None,
+    background_note=(
+        "Client has had £20,000 seized by the Metropolitan Police (London) as he "
+        "is unable to prove its origin with receipts and similar documentation."
+    ),
+    actions=[
+        "Record everything now: dates, times, officers involved, reference numbers, "
+        "what was seized, and exactly what was said about the seizure.",
+        "Keep any seizure paperwork and letters from the police or courts.",
+        "Instruct a solicitor (criminal defence / proceeds of crime / civil liberties) "
+        "as soon as possible; check legal aid eligibility on GOV.UK.",
+        "Ask your solicitor to make representations to the police or CPS for the "
+        "£20,000 to be returned.",
+        "Consider a court application for return of property, depending on the legal "
+        "basis of the seizure.",
+        "Keep a complete, chronological record of everything connected with the seizure "
+        "(letters, notices, receipts, bank statements, and details of conversations "
+        "with officers) — it may be needed to explain the money’s origin or to respond "
+        "to any Proceeds of Crime Act 2002 proceedings.",
+        "If seized under the Proceeds of Crime Act 2002, the police can detain the cash "
+        "and apply to a magistrates' court for continued detention or forfeiture — "
+        "early legal input matters.",
+        "Complain to the police if you believe the seizure was unlawful; refer serious "
+        "conduct concerns to the Independent Office for Police Conduct (IOPC).",
+        "Do not obstruct the police, destroy evidence, invent or alter records, or pay "
+        "anyone claiming they can 'fix' the seizure for a fee.",
+    ],
+    details_blocks=[
+        {
+            "summary": "More detail — Proceeds of Crime Act 2002 and your case",
+            "content": (
+                "Under Part 5 of the Proceeds of Crime Act 2002, police can detain cash "
+                "(including the £20,000 seized by the Metropolitan Police) where they "
+                "suspect it is recoverable property or intended for use in unlawful "
+                "conduct. Initial detention can be up to 48 hours; a magistrates’ court "
+                "can then authorise further detention, up to two years in total. The "
+                "police may apply to the magistrates’ court for forfeiture under "
+                "section 283 POCA. That is a civil proceeding decided on the balance of "
+                "probabilities, not beyond reasonable doubt. If the court is satisfied the "
+                "cash is recoverable property, it can order forfeiture. Because Client is "
+                "unable to prove the money’s origin with receipts or similar "
+                "documentation, explaining the source of the funds will be central to "
+                "resisting forfeiture or seeking return. Bank statements, withdrawal "
+                "records, invoices, correspondence, and any other evidence showing how the "
+                "£20,000 was lawfully obtained should be gathered and given to a solicitor. "
+                "A solicitor can make representations opposing detention or forfeiture, "
+                "apply for the cash’s return, and advise on legal aid eligibility."
+            ),
+        }
+    ],
     session_storage_key="mdRefreshed",
     footer_icon="🌱",
     footer_brand="seedAI",
