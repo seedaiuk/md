@@ -46,7 +46,7 @@ CONFIG = ProfileConfig(
     companies_house=None,
     background_note=(
         "Client has had £20,000 seized by the Metropolitan Police (London) as he "
-        "is unable to prove its origin with receipts and similar documentation."
+        "is unable to prove its origin with receipts and similar documentation.[1]"
     ),
     actions=[
         "Record everything now: dates, times, officers involved, reference numbers, "
@@ -64,28 +64,28 @@ CONFIG = ProfileConfig(
         "to any Proceeds of Crime Act 2002 proceedings.",
         "If seized under the Proceeds of Crime Act 2002, the police can initially detain "
         "cash for up to 48 hours without court authority; any further detention requires a "
-        "magistrates' court order, and total detention can run up to two years. The "
+        "magistrates' court order, and total detention can run up to two years.[2] The "
         "police may then apply to the magistrates' court for forfeiture under section "
         "283 POCA — early legal input matters.",
         "Complain to the police if you believe the seizure was unlawful; refer serious "
-        "conduct concerns to the Independent Office for Police Conduct (IOPC).",
+        "conduct concerns to the Independent Office for Police Conduct (IOPC).[3]",
         "Do not obstruct the police, destroy evidence, invent or alter records.",
     ],
     details_blocks=[
         {
             "summary": "More detail — Proceeds of Crime Act 2002 and your case",
             "content": (
-                "<p>Under Part 5 of the Proceeds of Crime Act 2002, police can detain cash "
+                "<p>Under Part 5 of the Proceeds of Crime Act 2002<sup>[4]</sup>, police can detain cash "
                 "(including the £20,000 seized by the Metropolitan Police) where they "
                 "suspect it is "
                 "<span class=\"legal-term\" data-tip=\"In legal terms under POCA 2002, 'recoverable property' means property that represents the proceeds of crime, or is intended for use in unlawful conduct. The court must be satisfied, on the balance of probabilities, that the cash is recoverable property before it can order forfeiture under section 283.\">"
                 "<a href=\"https://en.wikipedia.org/wiki/Proceeds_of_Crime_Act_2002\" target=\"_blank\" rel=\"noopener noreferrer\">recoverable property</a>"
-                "</span> or intended for use in unlawful conduct. Forfeiture is applied for under section 283 POCA and is a civil "
-                "proceeding decided on the balance of probabilities — not beyond "
+                "</span> or intended for use in unlawful conduct. Forfeiture is applied for under section 283 POCA<sup>[5]</sup> and is a civil "
+                "proceeding decided on the balance of probabilities<sup>[6]</sup> — not beyond "
                 "reasonable doubt. If the court is satisfied the cash is "
                 "<span class=\"legal-term\" data-tip=\"In legal terms under POCA 2002, 'recoverable property' means property that represents the proceeds of crime, or is intended for use in unlawful conduct. The court must be satisfied, on the balance of probabilities, that the cash is recoverable property before it can order forfeiture under section 283.\">"
                 "<a href=\"https://en.wikipedia.org/wiki/Proceeds_of_Crime_Act_2002\" target=\"_blank\" rel=\"noopener noreferrer\">recoverable property</a>"
-                "</span>, it can order forfeiture. Because Client is unable to prove the "
+                "</span><sup>[7]</sup>, it can order forfeiture. Because Client is unable to prove the "
                 "money’s origin with receipts or similar documentation, explaining the "
                 "source of the funds will be central to resisting forfeiture or seeking "
                 "return. Bank statements, withdrawal records, invoices, correspondence, "
@@ -101,10 +101,10 @@ CONFIG = ProfileConfig(
             "content": (
                 "<ul>"
                 "<li><strong>How long the police can hold the money before applying to court:</strong> "
-                "Initial detention without court authority is limited to 48 hours. To keep holding the cash "
+                "Initial detention without court authority is limited to 48 hours<sup>[8]</sup>. To keep holding the cash "
                 "beyond that, the police must apply to a magistrates' court for continued detention. A "
                 "magistrates' court can authorise further detention, and total detention under POCA Part 5 "
-                "can run up to two years.</li>"
+                "can run up to two years<sup>[9]</sup>.</li>"
                 "<li><strong>How long the application process takes:</strong> An application for continued "
                 "detention is made to a magistrates' court and can be dealt with relatively quickly once listed. "
                 "A forfeiture application under section 283 POCA is a separate civil proceeding; it is decided "
@@ -119,9 +119,26 @@ CONFIG = ProfileConfig(
                 "origin (bank statements, withdrawal records, invoices, correspondence) is central to resisting "
                 "forfeiture or securing return. A solicitor can also advise on legal aid eligibility.</li>"
                 "<li><strong>If you believe the seizure was unlawful:</strong> You can complain to the police, "
-                "and refer serious conduct concerns to the Independent Office for Police Conduct (IOPC). Do not "
+                "and refer serious conduct concerns to the Independent Office for Police Conduct (IOPC)<sup>[10]</sup>. Do not "
                 "obstruct the police, destroy evidence, or invent or alter records.</li>"
                 "</ul>"
+            ),
+        },
+        {
+            "summary": "Sources & footnotes",
+            "content": (
+                "<ol>"
+                "<li>[1] Client statement regarding £20,000 seizure by Metropolitan Police — not independently verified.</li>"
+                "<li>[2] Proceeds of Crime Act 2002, Part 5 — detention of cash — legislation.gov.uk/uksi/2002/29/part/5/made</li>"
+                "<li>[3] Independent Office for Police Conduct (IOPC) — police conduct complaints — ipoc.police.uk</li>"
+                "<li>[4] Proceeds of Crime Act 2002, Part 5 — detention powers — legislation.gov.uk/uksi/2002/29/part/5/made</li>"
+                "<li>[5] Proceeds of Crime Act 2002, s.283 — civil forfeiture — legislation.gov.uk/ukpga/2002/29/section/283</li>"
+                "<li>[6] Civil standard of proof — balance of probabilities — Civil Procedure Rules</li>"
+                "<li>[7] Recoverable property — proceeds of crime definition under POCA 2002</li>"
+                "<li>[8] Police detention without warrant — 48 hours limit — PACE Act 1984 s.47 / POCA 2002</li>"
+                "<li>[9] POCA 2002 — maximum two years total detention of cash</li>"
+                "<li>[10] IOPC complaint process — Independent Office for Police Conduct — ipoc.police.uk</li>"
+                "</ol>"
             ),
         }
     ],
