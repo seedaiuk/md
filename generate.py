@@ -176,6 +176,7 @@ CONFIG = ProfileConfig(
                 "<li>Estimated total for full case work: <strong>60 hours × £250 = £15,000</strong>.</li>"
                 "<li>Work completed so far: <strong>12 hours × £250 = £3,000 running cost</strong>.</li>"
                 "<li>To prepare the case and have a solicitor present it once at court: <strong>60 hours × £250 = £15,000</strong> (preparation) plus one solicitor court appearance.</li>"
+                "<li>Legal aid estimate: civil forfeiture proceedings under POCA Part 5 are civil, not criminal, so legal aid is generally not available for them. Criminal legal aid may apply if related criminal proceedings are brought, subject to the means test (income/capital) and merits test — check eligibility on GOV.UK.</li>"
                 "<li>A solicitor would only be engaged to present the final case after options have been sorted through.</li>"
                 "</ul>"
             ),
