@@ -173,8 +173,9 @@ CONFIG = ProfileConfig(
                 "<ul>"
                 "<li><strong>Estimated legal costs</strong> are based on average London solicitor hourly rates.</li>"
                 "<li>Average London rate: <strong>£250 per hour</strong> (typical range £150–£400 depending on seniority and firm).</li>"
-                "<li>Estimated total for full case work: <strong>100 hours × £250 = £25,000</strong>.</li>"
+                "<li>Estimated total for full case work: <strong>60 hours × £250 = £15,000</strong>.</li>"
                 "<li>Work completed so far: <strong>12 hours × £250 = £3,000 running cost</strong>.</li>"
+                "<li>To prepare the case and have a solicitor present it once at court: <strong>60 hours × £250 = £15,000</strong> (preparation) plus one solicitor court appearance.</li>"
                 "<li>A solicitor would only be engaged to present the final case after options have been sorted through.</li>"
                 "</ul>"
             ),
