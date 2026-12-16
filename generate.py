@@ -66,22 +66,7 @@ CONFIG = ProfileConfig(
         "cash for up to 48 hours without court authority; any further detention requires a "
         "magistrates' court order, and total detention can run up to two years.[2] The "
         "police may then apply to the magistrates' court for forfeiture under section "
-        "283 POCA — early legal input matters. 4a — To find the magistrates' court "
-        "order for continued detention: check the seizure/detention paperwork given "
-        "when the £20,000 was taken (it should name the court and hearing dates); ask "
-        "the Metropolitan Police which court heard the application and what order was "
-        "made; or make a Subject Access Request under UK GDPR Art. 15 to the Met "
-        "(one-month response deadline). You can also contact the magistrates' court "
-        "listings office directly, or instruct a solicitor to obtain the order and "
-        "verify the police followed the 48-hour rule and proper court authority.",
-        "4b — Estimated legal costs: instructing a criminal defence / POCA solicitor "
-        "to trace the magistrates' court order, review detention authority, and oppose "
-        "forfeiture or apply for return of the £20,000 typically involves an initial "
-        "review and advice stage, plus representation at magistrates' court hearings. "
-        "Costs depend on case complexity, whether the application is opposed, and "
-        "whether legal aid is available — check legal aid eligibility on GOV.UK. A "
-        "solicitor can provide a cost estimate after reviewing the seizure paperwork "
-        "and any court documents.",
+        "283 POCA — early legal input matters.",
         "Complain to the police if you believe the seizure was unlawful; refer serious "
         "conduct concerns to the Independent Office for Police Conduct (IOPC).[3]",
         "Do not obstruct the police, destroy evidence, invent or alter records.",
@@ -192,8 +177,8 @@ CONFIG = ProfileConfig(
     footer_icon="🌱",
     footer_brand="seedAI",
     output_filename="index.html",
-    css_url="https://seedaiuk.github.io/redress/global.css",
-    js_url="https://seedaiuk.github.io/redress/global.js",
+    css_url="global.css",
+    js_url="global.js",
 )
 
 
