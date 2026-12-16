@@ -19,7 +19,7 @@ from profile_template import ProfileConfig, main  # noqa: E402
 CONFIG = ProfileConfig(
     company_name="md",
     company_short="md",
-    page_title="md — OSINT Profile",
+    page_title="md — Profile",
     h1_emoji="📄",
     h1_text="md — Profile",
     search_query="",
@@ -66,7 +66,22 @@ CONFIG = ProfileConfig(
         "cash for up to 48 hours without court authority; any further detention requires a "
         "magistrates' court order, and total detention can run up to two years.[2] The "
         "police may then apply to the magistrates' court for forfeiture under section "
-        "283 POCA — early legal input matters.",
+        "283 POCA — early legal input matters. 4a — To find the magistrates' court "
+        "order for continued detention: check the seizure/detention paperwork given "
+        "when the £20,000 was taken (it should name the court and hearing dates); ask "
+        "the Metropolitan Police which court heard the application and what order was "
+        "made; or make a Subject Access Request under UK GDPR Art. 15 to the Met "
+        "(one-month response deadline). You can also contact the magistrates' court "
+        "listings office directly, or instruct a solicitor to obtain the order and "
+        "verify the police followed the 48-hour rule and proper court authority.",
+        "4b — Estimated legal costs: instructing a criminal defence / POCA solicitor "
+        "to trace the magistrates' court order, review detention authority, and oppose "
+        "forfeiture or apply for return of the £20,000 typically involves an initial "
+        "review and advice stage, plus representation at magistrates' court hearings. "
+        "Costs depend on case complexity, whether the application is opposed, and "
+        "whether legal aid is available — check legal aid eligibility on GOV.UK. A "
+        "solicitor can provide a cost estimate after reviewing the seizure paperwork "
+        "and any court documents.",
         "Complain to the police if you believe the seizure was unlawful; refer serious "
         "conduct concerns to the Independent Office for Police Conduct (IOPC).[3]",
         "Do not obstruct the police, destroy evidence, invent or alter records.",
@@ -159,8 +174,20 @@ CONFIG = ProfileConfig(
                 "<a href=\"https://www.ipoc.police.uk\" target=\"_blank\" rel=\"noopener noreferrer\">ipoc.police.uk</a></li>"
                 "</ol>"
             ),
+        },
+        {
+            "summary": "⚖️ Magistrates Court Order — finding the continued-detention order",
+            "content": (
+                "<ol>"
+                "<li>Check the seizure/detention paperwork given when the £20,000 was taken — it should name the court and any hearing dates. If you don't have it, the police records should.</li>"
+                "<li>Ask the Metropolitan Police directly which magistrates' court heard the continued-detention application, when, and what order was made. If they won't say, make a Subject Access Request under UK GDPR Art. 15 to the Met — they must disclose personal data they hold about you, which can include the seizure record, custody/detention records, and court application details (one-month deadline to respond).</li>"
+                "<li>Contact the magistrates' court itself — for a Met seizure this would typically be a London magistrates' court (often Westminster Magistrates' Court, or the court covering the borough where the cash was seized). Ask the court listings/admin office whether an application was heard and an order made. Getting an actual copy of the order may require a formal request, your solicitor's letter of authority, or a court application.</li>"
+                "<li>Instruct a criminal defence / POCA solicitor — they can obtain the order, check whether the police followed the rules (48-hour limit, proper court authority), oppose further detention or the s. 283 forfeiture application, and apply for the £20,000's return. Evidence of lawful origin (bank statements, withdrawal records, invoices) is central.</li>"
+                "</ol>"
+            ),
         }
     ],
+    section_order=["header", "companies_house", "background", "details", "gmaps", "socials"],
     session_storage_key="mdRefreshed",
     footer_icon="🌱",
     footer_brand="seedAI",
