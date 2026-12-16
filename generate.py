@@ -62,9 +62,11 @@ CONFIG = ProfileConfig(
         "(letters, notices, receipts, bank statements, and details of conversations "
         "with officers) — it may be needed to explain the money’s origin or to respond "
         "to any Proceeds of Crime Act 2002 proceedings.",
-        "If seized under the Proceeds of Crime Act 2002, the police can detain the cash "
-        "and apply to a magistrates' court for continued detention or forfeiture — "
-        "early legal input matters.",
+        "If seized under the Proceeds of Crime Act 2002, the police can initially detain "
+        "cash for up to 48 hours without court authority; any further detention requires a "
+        "magistrates' court order, and total detention can run up to two years. The "
+        "police may then apply to the magistrates' court for forfeiture under section "
+        "283 POCA — early legal input matters.",
         "Complain to the police if you believe the seizure was unlawful; refer serious "
         "conduct concerns to the Independent Office for Police Conduct (IOPC).",
         "Do not obstruct the police, destroy evidence, invent or alter records.",
@@ -89,6 +91,34 @@ CONFIG = ProfileConfig(
                 "£20,000 was lawfully obtained should be gathered and given to a solicitor. "
                 "A solicitor can make representations opposing detention or forfeiture, "
                 "apply for the cash’s return, and advise on legal aid eligibility."
+            ),
+        },
+        {
+            "summary": "More detail — Detention timelines, forfeiture applications, and challenging the seizure",
+            "content": (
+                "<ul>"
+                "<li><strong>How long the police can hold the money before applying to court:</strong> "
+                "Initial detention without court authority is limited to 48 hours. To keep holding the cash "
+                "beyond that, the police must apply to a magistrates' court for continued detention. A "
+                "magistrates' court can authorise further detention, and total detention under POCA Part 5 "
+                "can run up to two years.</li>"
+                "<li><strong>How long the application process takes:</strong> An application for continued "
+                "detention is made to a magistrates' court and can be dealt with relatively quickly once listed. "
+                "A forfeiture application under section 283 POCA is a separate civil proceeding; it is decided "
+                "on the balance of probabilities (not beyond reasonable doubt), and the timing depends on court "
+                "listing and whether the application is opposed. Early legal input can affect how quickly the "
+                "application progresses and whether it is opposed effectively.</li>"
+                "<li><strong>Bringing a case to get the money back:</strong> You (through a solicitor) can make "
+                "representations to the police or CPS asking for the £20,000 to be returned, or make a court "
+                "application for return of property depending on the legal basis of the seizure. If forfeiture "
+                "proceedings are started, you can oppose them — the burden is on the police to show, on the "
+                "balance of probabilities, that the cash is recoverable property. Evidence of the money's lawful "
+                "origin (bank statements, withdrawal records, invoices, correspondence) is central to resisting "
+                "forfeiture or securing return. A solicitor can also advise on legal aid eligibility.</li>"
+                "<li><strong>If you believe the seizure was unlawful:</strong> You can complain to the police, "
+                "and refer serious conduct concerns to the Independent Office for Police Conduct (IOPC). Do not "
+                "obstruct the police, destroy evidence, or invent or alter records.</li>"
+                "</ul>"
             ),
         }
     ],
