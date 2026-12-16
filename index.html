@@ -112,12 +112,17 @@ a:hover {
     text-decoration: underline;
 }
 a[target="_blank"]::after {
-    content: "↪";
-    font-size: 0.6em;
-    color: #888;
-    margin-left: 0.1em;
+    content: "";
+    display: inline-block;
+    width: 0.75em;
+    height: 0.75em;
+    margin-left: 0.15em;
     position: relative;
-    top: -1px;
+    top: 0.05em;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M6 1h4v4h1V0H0v1h4z' fill='%23666'/%3E%3C/svg%3E");
+    background-size: contain;
+    background-repeat: no-repeat;
+    opacity: 0.7;
 }
 .table-wrap {
     overflow-x: auto;
@@ -257,7 +262,7 @@ footer.seedai-footer {
 </head>
 <body>
 <div class="top-panel">
-    <div class="timestamp-panel">16 Dec 2026 13:20 GMT</div>
+    <div class="timestamp-panel">16 Dec 2026 13:33 GMT</div>
 </div>
 <h1>📄 md — Profile</h1>
 <p><strong>Source:</strong> not yet gathered</p>
@@ -296,7 +301,7 @@ footer.seedai-footer {
 
 <details>
 <summary>Sources &amp; footnotes</summary>
-<ol><li>[1] Client statement regarding £20,000 seizure by Metropolitan Police — not independently verified.</li><li>[2] Proceeds of Crime Act 2002, Part 5 — detention of cash — legislation.gov.uk/uksi/2002/29/part/5/made</li><li>[3] Independent Office for Police Conduct (IOPC) — police conduct complaints — ipoc.police.uk</li><li>[4] Proceeds of Crime Act 2002, Part 5 — detention powers — legislation.gov.uk/uksi/2002/29/part/5/made</li><li>[5] Proceeds of Crime Act 2002, s.283 — civil forfeiture — legislation.gov.uk/ukpga/2002/29/section/283</li><li>[6] Civil standard of proof — balance of probabilities — Civil Procedure Rules</li><li>[7] Recoverable property — proceeds of crime definition under POCA 2002</li><li>[8] Police detention without warrant — 48 hours limit — PACE Act 1984 s.47 / POCA 2002</li><li>[9] POCA 2002 — maximum two years total detention of cash</li><li>[10] IOPC complaint process — Independent Office for Police Conduct — ipoc.police.uk</li></ol>
+<ol><li>[1] Client statement regarding £20,000 seizure by Metropolitan Police — not independently verified.</li><li>[2] Proceeds of Crime Act 2002, Part 5 — detention of cash — <a href="https://www.legislation.gov.uk/uksi/2002/29/part/5/made" target="_blank" rel="noopener noreferrer">legislation.gov.uk</a></li><li>[3] Independent Office for Police Conduct (IOPC) — police conduct complaints — <a href="https://www.ipoc.police.uk" target="_blank" rel="noopener noreferrer">ipoc.police.uk</a></li><li>[4] Proceeds of Crime Act 2002, Part 5 — detention powers — <a href="https://www.legislation.gov.uk/uksi/2002/29/part/5/made" target="_blank" rel="noopener noreferrer">legislation.gov.uk</a></li><li>[5] Proceeds of Crime Act 2002, s.283 — civil forfeiture — <a href="https://www.legislation.gov.uk/ukpga/2002/29/section/283" target="_blank" rel="noopener noreferrer">legislation.gov.uk</a></li><li>[6] Civil standard of proof — balance of probabilities — Civil Procedure Rules</li><li>[7] Recoverable property — proceeds of crime definition under POCA 2002</li><li>[8] Police detention without warrant — 48 hours limit — PACE Act 1984 s.47 / POCA 2002</li><li>[9] POCA 2002 — maximum two years total detention of cash</li><li>[10] IOPC complaint process — Independent Office for Police Conduct — <a href="https://www.ipoc.police.uk" target="_blank" rel="noopener noreferrer">ipoc.police.uk</a></li></ol>
 </details>
 
 
