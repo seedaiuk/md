@@ -75,20 +75,25 @@ CONFIG = ProfileConfig(
         {
             "summary": "More detail — Proceeds of Crime Act 2002 and your case",
             "content": (
-                "Under Part 5 of the Proceeds of Crime Act 2002, police can detain cash "
+                "<p>Under Part 5 of the Proceeds of Crime Act 2002, police can detain cash "
                 "(including the £20,000 seized by the Metropolitan Police) where they "
-                "suspect it is recoverable property or intended for use in unlawful "
-                "conduct. Forfeiture is applied for under section 283 POCA and is a civil "
+                "suspect it is "
+                "<span class=\"legal-term\" data-tip=\"In legal terms under POCA 2002, 'recoverable property' means property that represents the proceeds of crime, or is intended for use in unlawful conduct. The court must be satisfied, on the balance of probabilities, that the cash is recoverable property before it can order forfeiture under section 283.\">"
+                "<a href=\"https://en.wikipedia.org/wiki/Proceeds_of_Crime_Act_2002\" target=\"_blank\" rel=\"noopener noreferrer\">recoverable property</a>"
+                "</span> or intended for use in unlawful conduct. Forfeiture is applied for under section 283 POCA and is a civil "
                 "proceeding decided on the balance of probabilities — not beyond "
-                "reasonable doubt. If the court is satisfied the cash is recoverable "
-                "property, it can order forfeiture. Because Client is unable to prove the "
+                "reasonable doubt. If the court is satisfied the cash is "
+                "<span class=\"legal-term\" data-tip=\"In legal terms under POCA 2002, 'recoverable property' means property that represents the proceeds of crime, or is intended for use in unlawful conduct. The court must be satisfied, on the balance of probabilities, that the cash is recoverable property before it can order forfeiture under section 283.\">"
+                "<a href=\"https://en.wikipedia.org/wiki/Proceeds_of_Crime_Act_2002\" target=\"_blank\" rel=\"noopener noreferrer\">recoverable property</a>"
+                "</span>, it can order forfeiture. Because Client is unable to prove the "
                 "money’s origin with receipts or similar documentation, explaining the "
                 "source of the funds will be central to resisting forfeiture or seeking "
                 "return. Bank statements, withdrawal records, invoices, correspondence, "
                 "and any other evidence showing how the £20,000 was lawfully obtained "
                 "should be gathered and given to a solicitor. A solicitor can make "
                 "representations opposing detention or forfeiture, apply for the cash’s "
-                "return, and advise on legal aid eligibility."
+                "return, and advise on legal aid eligibility. "
+                "<a href=\"#\" class=\"case-detail-link\">Greater detail relating to the circumstances of this case</a></p>"
             ),
         },
         {

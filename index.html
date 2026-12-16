@@ -208,11 +208,56 @@ footer.seedai-footer {
     box-shadow: none;
 }
 
+/* Legal term link with hover panel */
+.legal-term {
+    position: relative;
+    cursor: help;
+    border-bottom: 1px dotted #666;
+    text-decoration: none;
+    color: inherit;
+}
+.legal-term:hover::after {
+    content: attr(data-tip);
+    position: absolute;
+    bottom: 130%;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #1a3c5a;
+    color: #fff;
+    padding: 10px 14px;
+    border-radius: 6px;
+    white-space: pre-wrap;
+    max-width: 320px;
+    font-size: 0.88em;
+    line-height: 1.45;
+    z-index: 100;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+}
+.legal-term:hover::before {
+    content: "";
+    position: absolute;
+    bottom: 118%;
+    left: 50%;
+    transform: translateX(-50%);
+    border: 6px solid transparent;
+    border-top-color: #1a3c5a;
+    z-index: 101;
+}
+.case-detail-link {
+    color: #0066cc;
+    text-decoration: underline;
+    cursor: pointer;
+    font-size: 0.9em;
+}
+.case-detail-link:hover {
+    text-decoration: none;
+}
+
 </style>
 </head>
 <body>
 <div class="top-panel">
-    <div class="timestamp-panel">16 Dec 2026 11:18 GMT</div>
+    <div class="timestamp-panel">16 Dec 2026 13:15 GMT</div>
 </div>
 <h1>📄 md — Profile</h1>
 <p><strong>Source:</strong> not yet gathered</p>
@@ -241,7 +286,7 @@ footer.seedai-footer {
 
 <details>
 <summary>More detail — Proceeds of Crime Act 2002 and your case</summary>
-<p>Under Part 5 of the Proceeds of Crime Act 2002, police can detain cash (including the £20,000 seized by the Metropolitan Police) where they suspect it is recoverable property or intended for use in unlawful conduct. Forfeiture is applied for under section 283 POCA and is a civil proceeding decided on the balance of probabilities — not beyond reasonable doubt. If the court is satisfied the cash is recoverable property, it can order forfeiture. Because Client is unable to prove the money’s origin with receipts or similar documentation, explaining the source of the funds will be central to resisting forfeiture or seeking return. Bank statements, withdrawal records, invoices, correspondence, and any other evidence showing how the £20,000 was lawfully obtained should be gathered and given to a solicitor. A solicitor can make representations opposing detention or forfeiture, apply for the cash’s return, and advise on legal aid eligibility.</p>
+<p>Under Part 5 of the Proceeds of Crime Act 2002, police can detain cash (including the £20,000 seized by the Metropolitan Police) where they suspect it is <span class="legal-term" data-tip="In legal terms under POCA 2002, 'recoverable property' means property that represents the proceeds of crime, or is intended for use in unlawful conduct. The court must be satisfied, on the balance of probabilities, that the cash is recoverable property before it can order forfeiture under section 283."><a href="https://en.wikipedia.org/wiki/Proceeds_of_Crime_Act_2002" target="_blank" rel="noopener noreferrer">recoverable property</a></span> or intended for use in unlawful conduct. Forfeiture is applied for under section 283 POCA and is a civil proceeding decided on the balance of probabilities — not beyond reasonable doubt. If the court is satisfied the cash is <span class="legal-term" data-tip="In legal terms under POCA 2002, 'recoverable property' means property that represents the proceeds of crime, or is intended for use in unlawful conduct. The court must be satisfied, on the balance of probabilities, that the cash is recoverable property before it can order forfeiture under section 283."><a href="https://en.wikipedia.org/wiki/Proceeds_of_Crime_Act_2002" target="_blank" rel="noopener noreferrer">recoverable property</a></span>, it can order forfeiture. Because Client is unable to prove the money’s origin with receipts or similar documentation, explaining the source of the funds will be central to resisting forfeiture or seeking return. Bank statements, withdrawal records, invoices, correspondence, and any other evidence showing how the £20,000 was lawfully obtained should be gathered and given to a solicitor. A solicitor can make representations opposing detention or forfeiture, apply for the cash’s return, and advise on legal aid eligibility. <a href="#" class="case-detail-link">Greater detail relating to the circumstances of this case</a></p>
 </details>
 
 <details>
