@@ -52,10 +52,8 @@ CONFIG = ProfileConfig(
         "Record everything now: dates, times, officers involved, reference numbers, "
         "what was seized, and exactly what was said about the seizure.",
         "Keep any seizure paperwork and letters from the police or courts.",
-        "Instruct a solicitor (criminal defence / proceeds of crime / civil liberties) "
-        "as soon as possible; check legal aid eligibility on GOV.UK.",
-        "Ask your solicitor to make representations to the police or CPS for the "
-        "£20,000 to be returned.",
+        "Check legal aid eligibility on GOV.UK.",
+        "Make representations to the police or CPS asking for the £20,000 to be returned.",
         "Consider a court application for return of property, depending on the legal "
         "basis of the seizure.",
         "Keep a complete, chronological record of everything connected with the seizure "
@@ -90,9 +88,7 @@ CONFIG = ProfileConfig(
                 "source of the funds will be central to resisting forfeiture or seeking "
                 "return. Bank statements, withdrawal records, invoices, correspondence, "
                 "and any other evidence showing how the £20,000 was lawfully obtained "
-                "should be gathered and given to a solicitor. A solicitor can make "
-                "representations opposing detention or forfeiture, apply for the cash’s "
-                "return, and advise on legal aid eligibility. "
+                "should be gathered and kept ready. Legal aid eligibility can be checked on GOV.UK. "
                 "<a href=\"#\" class=\"case-detail-link\">Greater detail relating to the circumstances of this case</a></p>"
             ),
         },
@@ -111,13 +107,13 @@ CONFIG = ProfileConfig(
                 "on the balance of probabilities (not beyond reasonable doubt), and the timing depends on court "
                 "listing and whether the application is opposed. Early legal input can affect how quickly the "
                 "application progresses and whether it is opposed effectively.</li>"
-                "<li><strong>Bringing a case to get the money back:</strong> You (through a solicitor) can make "
+                "<li><strong>Bringing a case to get the money back:</strong> You can make "
                 "representations to the police or CPS asking for the £20,000 to be returned, or make a court "
                 "application for return of property depending on the legal basis of the seizure. If forfeiture "
                 "proceedings are started, you can oppose them — the burden is on the police to show, on the "
                 "balance of probabilities, that the cash is recoverable property. Evidence of the money's lawful "
                 "origin (bank statements, withdrawal records, invoices, correspondence) is central to resisting "
-                "forfeiture or securing return. A solicitor can also advise on legal aid eligibility.</li>"
+                "forfeiture or securing return. Legal aid eligibility can be checked on GOV.UK.</li>"
                 "<li><strong>If you believe the seizure was unlawful:</strong> You can complain to the police, "
                 "and refer serious conduct concerns to the Independent Office for Police Conduct (IOPC)<sup>[10]</sup>. Do not "
                 "obstruct the police, destroy evidence, or invent or alter records.</li>"
@@ -166,9 +162,21 @@ CONFIG = ProfileConfig(
                 "<ol>"
                 "<li>Check the seizure/detention paperwork given when the £20,000 was taken — it should name the court and any hearing dates. If you don't have it, the police records should.</li>"
                 "<li>Ask the Metropolitan Police directly which magistrates' court heard the continued-detention application, when, and what order was made. If they won't say, make a Subject Access Request under UK GDPR Art. 15 to the Met — they must disclose personal data they hold about you, which can include the seizure record, custody/detention records, and court application details (one-month deadline to respond).</li>"
-                "<li>Contact the magistrates' court itself — for a Met seizure this would typically be a London magistrates' court (often Westminster Magistrates' Court, or the court covering the borough where the cash was seized). Ask the court listings/admin office whether an application was heard and an order made. Getting an actual copy of the order may require a formal request, your solicitor's letter of authority, or a court application.</li>"
-                "<li>Instruct a criminal defence / POCA solicitor — they can obtain the order, check whether the police followed the rules (48-hour limit, proper court authority), oppose further detention or the s. 283 forfeiture application, and apply for the £20,000's return. Evidence of lawful origin (bank statements, withdrawal records, invoices) is central.</li>"
+                "<li>Contact the magistrates' court itself — for a Met seizure this would typically be a London magistrates' court (often Westminster Magistrates' Court, or the court covering the borough where the cash was seized). Ask the court listings/admin office whether an application was heard and an order made. Getting an actual copy of the order may require a formal request or a court application.</li>"
+                "<li>Obtain the order, check whether the police followed the rules (48-hour limit, proper court authority), oppose further detention or the s. 283 forfeiture application, and apply for the £20,000's return. Evidence of lawful origin (bank statements, withdrawal records, invoices) is central.</li>"
                 "</ol>"
+            ),
+        },
+        {
+            "summary": "💰 Rough Cost Estimate — London solicitor fees",
+            "content": (
+                "<ul>"
+                "<li><strong>Estimated legal costs</strong> are based on average London solicitor hourly rates.</li>"
+                "<li>Average London rate: <strong>£250 per hour</strong> (typical range £150–£400 depending on seniority and firm).</li>"
+                "<li>Estimated total for full case work: <strong>100 hours × £250 = £25,000</strong>.</li>"
+                "<li>Work completed so far: <strong>12 hours × £250 = £3,000 running cost</strong>.</li>"
+                "<li>A solicitor would only be engaged to present the final case after options have been sorted through.</li>"
+                "</ul>"
             ),
         }
     ],
